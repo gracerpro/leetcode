@@ -48,3 +48,4 @@ Read the binary search
 874. Walking Robot Simulation
 2069. Walking Robot Simulation II
 Read the basic data structures, b-tree indexes
+Read the AI news
