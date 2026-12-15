@@ -49,3 +49,4 @@ Read the binary search
 2069. Walking Robot Simulation II
 Read the basic data structures, b-tree indexes
 Read the AI news
+Watch the PostgreSQL big interview
