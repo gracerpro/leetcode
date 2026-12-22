@@ -51,3 +51,4 @@ Read the basic data structures, b-tree indexes
 Read the AI news
 Watch the PostgreSQL big interview
 Read the Chapter 2. Harness, tools, and MCP
+Install Ubuntu 26.04 LTS
